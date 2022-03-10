@@ -1,13 +1,13 @@
 # 안녕하세요 
 
-* [(1)강원사대부고 테스트 위키 1](page_사대부고1)
-* [(2)강원사대부고 테스트 위키 2](page_사대부고2)
+* [신조어](https://namu.wiki/w/%EC%8B%A0%EC%A1%B0%EC%96%B4)
+* [ㅋㅋㄹㅃㅃ](https://namu.wiki/w/%EC%B0%AC%EA%B5%AC?from=%E3%85%8B%E3%85%8B%E3%84%B9%E3%85%83%E3%85%83)
 
 page_사대부고1 
 
-#  참고 자료들
+#  나란 무엇인가
 
-* [위키피디아 정보](https://ko.wikipedia.org/wiki/%EC%A0%95%EB%B3%B4)
+* [나](https://namu.wiki/w/%EB%82%98)
 
 * [SW 교육 포탈 EBS 이솦](https://www.ebssw.kr/)
 * [아이콘](https://namu.wiki/w/iKON)
